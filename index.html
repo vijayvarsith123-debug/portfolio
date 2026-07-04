@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Vijay Varsith I - Professional Web Developer specializing in high-performance websites, Tamil digital media, and AI tax planners.">
+    <title>Vijay Varsith I | Web Developer Portfolio</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- CSS Style Sheets -->
+    <link rel="stylesheet" href="style.css?v=1.1">
+</head>
+<body class="cyber-theme">
+    <!-- Div container for interactive Ferrofluid WebGL background -->
+    <div id="cyber-particles"></div>
+    
+    <!-- Target Cursor (TargetCursor component) -->
+    <div id="target-cursor" class="target-cursor-wrapper">
+      <div id="target-cursor-dot" class="target-cursor-dot" style="background-color: #B497CF;"></div>
+      <div class="target-cursor-corner corner-tl" style="border-color: #B497CF;"></div>
+      <div class="target-cursor-corner corner-tr" style="border-color: #B497CF;"></div>
+      <div class="target-cursor-corner corner-br" style="border-color: #B497CF;"></div>
+      <div class="target-cursor-corner corner-bl" style="border-color: #B497CF;"></div>
+    </div>
+
+    <!-- Header Navigation (PillNav component) -->
+    <header class="pill-nav-container-wrapper">
+        <div class="pill-nav-container">
+          <nav class="pill-nav" aria-label="Primary" style="--base: #000000; --pill-bg: #ffffff; --pill-text: #000000; --hover-text: #ffffff;">
+            <a class="pill-logo" href="#home" aria-label="Home" id="header-logo">
+              <span class="logo-text-icon">&lt;V/&gt;</span>
+            </a>
+        
+            <div class="pill-nav-items desktop-only" id="pill-nav-items-container">
+              <ul class="pill-list" role="menubar">
+                <li role="none">
+                  <a role="menuitem" href="#home" class="pill is-active nav-link" id="nav-link-home">
+                    <span class="hover-circle" aria-hidden="true"></span>
+                    <span class="label-stack">
+                      <span class="pill-label">Home</span>
+                      <span class="pill-label-hover" aria-hidden="true">Home</span>
+                    </span>
+                  </a>
+                </li>
+                <li role="none">
+                  <a role="menuitem" href="#about" class="pill nav-link" id="nav-link-about">
+                    <span class="hover-circle" aria-hidden="true"></span>
+                    <span class="label-stack">
+                      <span class="pill-label">About</span>
+                      <span class="pill-label-hover" aria-hidden="true">About</span>
+                    </span>
+                  </a>
+                </li>
+                <li role="none">
+                  <a role="menuitem" href="#skills" class="pill nav-link" id="nav-link-skills">
+                    <span class="hover-circle" aria-hidden="true"></span>
+                    <span class="label-stack">
+                      <span class="pill-label">Skills</span>
+                      <span class="pill-label-hover" aria-hidden="true">Skills</span>
+                    </span>
+                  </a>
+                </li>
+                <li role="none">
+                  <a role="menuitem" href="#projects" class="pill nav-link" id="nav-link-projects">
+                    <span class="hover-circle" aria-hidden="true"></span>
+                    <span class="label-stack">
+                      <span class="pill-label">Projects</span>
+                      <span class="pill-label-hover" aria-hidden="true">Projects</span>
+                    </span>
+                  </a>
+                </li>
+                <li role="none">
+                  <a role="menuitem" href="#contact" class="pill nav-link" id="nav-link-contact">
+                    <span class="hover-circle" aria-hidden="true"></span>
+                    <span class="label-stack">
+                      <span class="pill-label">Contact</span>
+                      <span class="pill-label-hover" aria-hidden="true">Contact</span>
+                    </span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+        
+            <button class="mobile-menu-button mobile-only" id="menu-toggle" aria-label="Toggle menu">
+              <span class="hamburger-line"></span>
+              <span class="hamburger-line"></span>
+            </button>
+          </nav>
+        
+          <div class="mobile-menu-popover mobile-only" id="mobile-menu-popover-panel">
+            <ul class="mobile-menu-list">
+              <li><a href="#home" class="mobile-menu-link is-active nav-link" id="mob-nav-link-home">Home</a></li>
+              <li><a href="#about" class="mobile-menu-link nav-link" id="mob-nav-link-about">About</a></li>
+              <li><a href="#skills" class="mobile-menu-link nav-link" id="mob-nav-link-skills">Skills</a></li>
+              <li><a href="#projects" class="mobile-menu-link nav-link" id="mob-nav-link-projects">Projects</a></li>
+              <li><a href="#contact" class="mobile-menu-link nav-link" id="mob-nav-link-contact">Contact</a></li>
+            </ul>
+          </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="hero-bg-glow"></div>
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="hero-tagline-wrapper">
+                        <span class="hero-pre-title">AVAILABLE FOR FREELANCE & COLLABORATION</span>
+                    </div>
+                    <h1 class="hero-title">
+                        Hi, I'm <span class="text-gradient font-accent">Vijay Varsith I</span><br>
+                        A Creative <span class="typed-text">Web Developer</span><span class="cursor">&nbsp;</span>
+                    </h1>
+                    <p class="hero-description">
+                        I build responsive, high-performance web systems and AI-powered interfaces. Specializing in modern web standards and seamless user experiences.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary btn-glow" id="hero-btn-projects">
+                            Explore Projects
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="btn-icon"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary" id="hero-btn-contact">
+                            Get In Touch
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="cyber-avatar-frame">
+                        <div class="glowing-ring ring-1"></div>
+                        <div class="glowing-ring ring-2"></div>
+                        <div class="glowing-ring ring-3"></div>
+                        <div class="avatar-box">
+                            <div class="code-editor-mockup">
+                                <div class="mockup-header">
+                                    <span class="dot red"></span>
+                                    <span class="dot yellow"></span>
+                                    <span class="dot green"></span>
+                                    <span class="tab">developer.json</span>
+                                </div>
+                                <div class="mockup-content">
+                                    <pre><code>{
+  <span class="keyword">"name"</span>: <span class="string">"Vijay Varsith I"</span>,
+  <span class="keyword">"role"</span>: <span class="string">"Web Developer"</span>,
+  <span class="keyword">"skills"</span>: [
+    <span class="string">"HTML5/CSS3"</span>,
+    <span class="string">"JavaScript"</span>,
+    <span class="string">"AI Integration"</span>
+  ],
+  <span class="keyword">"location"</span>: <span class="string">"Tamil Nadu, India"</span>
+}</code></pre>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <a href="#about" aria-label="Scroll to About Section">
+                    <span class="mouse">
+                        <span class="wheel"></span>
+                    </span>
+                    <span class="arrow-down"></span>
+                </a>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">01 // MY STORY</span>
+                    <h2 class="section-title">About Me</h2>
+                    <div class="title-underline"></div>
+                </div>
+                <div class="about-grid">
+                    <div class="about-image-container">
+                        <div class="cyber-card image-wrapper-glow">
+                            <div class="card-corner top-left"></div>
+                            <div class="card-corner top-right"></div>
+                            <div class="card-corner bottom-left"></div>
+                            <div class="card-corner bottom-right"></div>
+                            <div class="about-graphic">
+                                <div class="terminal-header">
+                                    <span class="terminal-title">varsith@terminal:~$</span>
+                                </div>
+                                <div class="terminal-body">
+                                    <p class="term-line"><span class="term-prompt">varsith@terminal:~$</span> neofetch</p>
+                                    <p class="term-line output"><span class="term-label">OS:</span> Cyber Web Environment</p>
+                                    <p class="term-line output"><span class="term-label">Kernel:</span> Clean Code + Dynamic UI</p>
+                                    <p class="term-line output"><span class="term-label">Uptime:</span> Continuous Iteration</p>
+                                    <p class="term-line output"><span class="term-label">Focus:</span> Interactive Media & AI Planning Tools</p>
+                                    <p class="term-line output"><span class="term-label">Motto:</span> Turn complex systems into elegant UI</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-info">
+                        <h3 class="about-heading text-gradient">Combining Modern Frontend Standards with Intelligent Integrations</h3>
+                        <p class="about-paragraph">
+                            I am a Web Developer focused on building clean, accessible, and high-performance digital solutions. My work spans from creating tailored media platforms for digital magazines to designing complex, AI-driven financial planning utilities.
+                        </p>
+                        <p class="about-paragraph">
+                            I believe in writing responsive, semantic, and SEO-optimized code. By merging visual aesthetics with reliable logic, I build websites that load rapidly and offer memorable user interactions.
+                        </p>
+                        <div class="about-stats">
+                            <div class="stat-item">
+                                <span class="stat-number text-gradient" id="stat-projects">5+</span>
+                                <span class="stat-label">Deployments</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number text-gradient" id="stat-experience">2+</span>
+                                <span class="stat-label">Years Coding</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number text-gradient" id="stat-coffee">100%</span>
+                                <span class="stat-label">Commitment</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">02 // CAPABILITIES</span>
+                    <h2 class="section-title">My Tech Stack</h2>
+                    <div class="title-underline"></div>
+                </div>
+                
+                <div class="skills-tabs">
+                    <button class="tab-btn active" data-category="all" id="tab-all">All Skills</button>
+                    <button class="tab-btn" data-category="frontend" id="tab-frontend">Frontend & Design</button>
+                    <button class="tab-btn" data-category="backend" id="tab-backend">Backend & AI</button>
+                </div>
+
+                <div class="skills-grid" id="skills-container">
+                    <!-- HTML5/CSS3 -->
+                    <div class="skill-card border-glow-card" data-category="frontend">
+                        <span class="edge-light"></span>
+                        <div class="border-glow-inner skill-card-inner">
+                            <div class="skill-icon-wrapper html-theme">
+                                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"></path><path d="M2 17l10 5 10-5"></path><path d="M2 12l10 5 10-5"></path></svg>
+                            </div>
+                            <h3 class="skill-title">HTML5 / Responsive CSS</h3>
+                            <p class="skill-desc">Accessible layouts, fluid grids, and custom variables for multi-device support.</p>
+                            <div class="skill-progress-bar">
+                                <div class="progress-fill" style="width: 95%"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- JavaScript -->
+                    <div class="skill-card border-glow-card" data-category="frontend">
+                        <span class="edge-light"></span>
+                        <div class="border-glow-inner skill-card-inner">
+                            <div class="skill-icon-wrapper js-theme">
+                                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+                            </div>
+                            <h3 class="skill-title">JavaScript (ES6+)</h3>
+                            <p class="skill-desc">Asynchronous event loops, REST API integration, and modular structures.</p>
+                            <div class="skill-progress-bar">
+                                <div class="progress-fill" style="width: 90%"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- React / Next.js -->
+                    <div class="skill-card border-glow-card" data-category="frontend">
+                        <span class="edge-light"></span>
+                        <div class="border-glow-inner skill-card-inner">
+                            <div class="skill-icon-wrapper git-theme">
+                                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path><path d="M2 12h20"></path></svg>
+                            </div>
+                            <h3 class="skill-title">React.js & Next.js</h3>
+                            <p class="skill-desc">Component-driven architectures, hooks, server-side rendering, and Vercel hosting.</p>
+                            <div class="skill-progress-bar">
+                                <div class="progress-fill" style="width: 85%"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- AI Integration -->
+                    <div class="skill-card border-glow-card" data-category="backend">
+                        <span class="edge-light"></span>
+                        <div class="border-glow-inner skill-card-inner">
+                            <div class="skill-icon-wrapper ui-theme">
+                                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="9" y1="3" x2="9" y2="21"></line><line x1="15" y1="3" x2="15" y2="21"></line><line x1="3" y1="9" x2="21" y2="9"></line><line x1="3" y1="15" x2="21" y2="15"></line></svg>
+                            </div>
+                            <h3 class="skill-title">AI API Integration</h3>
+                            <p class="skill-desc">Connecting LLMs, building structured prompts, and parsing complex dynamic responses.</p>
+                            <div class="skill-progress-bar">
+                                <div class="progress-fill" style="width: 80%"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Backend APIs -->
+                    <div class="skill-card border-glow-card" data-category="backend">
+                        <span class="edge-light"></span>
+                        <div class="border-glow-inner skill-card-inner">
+                            <div class="skill-icon-wrapper node-theme">
+                                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"></path></svg>
+                            </div>
+                            <h3 class="skill-title">Node.js & Serverless</h3>
+                            <p class="skill-desc">Writing secure endpoints, serverless functions, and processing client datasets.</p>
+                            <div class="skill-progress-bar">
+                                <div class="progress-fill" style="width: 78%"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tailwind & Modern UI -->
+                    <div class="skill-card border-glow-card" data-category="frontend">
+                        <span class="edge-light"></span>
+                        <div class="border-glow-inner skill-card-inner">
+                            <div class="skill-icon-wrapper css-theme">
+                                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                            </div>
+                            <h3 class="skill-title">Tailwind CSS & Styling</h3>
+                            <p class="skill-desc">Utilizing utility-first styling, smooth transitions, and responsive design systems.</p>
+                            <div class="skill-progress-bar">
+                                <div class="progress-fill" style="width: 90%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">03 // SELECTED WORK</span>
+                    <h2 class="section-title">Featured Projects</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project 1: Sattavilakku -->
+                    <div class="project-card pixel-card" data-variant="pink">
+                        <div class="project-media">
+                            <div class="media-overlay"></div>
+                            <div class="project-placeholder-visual proj-theme-1">
+                                <div class="visual-accent"></div>
+                                <span class="proj-tech-logo">✍</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="http://sattavilakku.com" target="_blank" rel="noopener noreferrer" class="project-link-btn" aria-label="Visit Sattavilakku Live Website">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-details">
+                            <span class="project-number">01</span>
+                            <h3 class="project-title">Sattavilakku</h3>
+                            <p class="project-desc">
+                                A high-performance digital publishing platform designed for a prominent Tamil magazine. Optimizes media loading speeds, content accessibility, and provides an elegant mobile reading interface.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">HTML5/CSS3</span>
+                                <span class="tag">JavaScript</span>
+                                <span class="tag">SEO Tuning</span>
+                                <span class="tag">Media Delivery</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: TAXORA -->
+                    <div class="project-card pixel-card" data-variant="pink">
+                        <div class="project-media">
+                            <div class="media-overlay"></div>
+                            <div class="project-placeholder-visual proj-theme-2">
+                                <div class="visual-accent"></div>
+                                <span class="proj-tech-logo">⚖</span>
+                            </div>
+                            <div class="project-actions">
+                                <a href="https://taxora-henna.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link-btn" aria-label="Visit TAXORA Live App">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-details">
+                            <span class="project-number">02</span>
+                            <h3 class="project-title">TAXORA</h3>
+                            <p class="project-desc">
+                                An intelligent, AI-powered tax planning companion. Simplifies calculations, analyzes tax saving schemes, structures deductions, and outputs customized financial recommendations.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">React/Next.js</span>
+                                <span class="tag">AI Engine</span>
+                                <span class="tag">Tailwind CSS</span>
+                                <span class="tag">API Integration</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">04 // CONNECT</span>
+                    <h2 class="section-title">Get in Touch</h2>
+                    <div class="title-underline"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-info-panel">
+                        <h3 class="contact-panel-title text-gradient">Let's build something epic together.</h3>
+                        <p class="contact-panel-desc">
+                            Have an idea, project, or full-time position you would like to discuss? Drop me a message and I'll get back to you within 24 hours.
+                        </p>
+                        
+                        <div class="contact-details-list">
+                            <div class="contact-detail-item">
+                                <div class="contact-detail-icon">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                                </div>
+                                <div class="contact-detail-text">
+                                    <span class="label">Email</span>
+                                    <a href="mailto:vijayvarsith123@gmail.com" class="value link-hover">vijayvarsith123@gmail.com</a>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-detail-item">
+                                <div class="contact-detail-icon">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                                </div>
+                                <div class="contact-detail-text">
+                                    <span class="label">Location</span>
+                                    <span class="value">Tamil Nadu, India</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="social-links-wrapper">
+                            <span class="social-links-label">Connect Socially:</span>
+                            <div class="social-links">
+                                <a href="https://www.instagram.com/basement__trader" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Instagram Profile">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                                </a>
+                                <a href="https://www.linkedin.com/in/vijay-varsith-i2506?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn Profile">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-panel">
+                        <form id="contact-form" class="cyber-form">
+                            <div class="form-group">
+                                <label for="form-name">Name</label>
+                                <input type="text" id="form-name" required placeholder="Your name">
+                                <span class="input-focus-line"></span>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="form-email">Email</label>
+                                <input type="email" id="form-email" required placeholder="your.email@domain.com">
+                                <span class="input-focus-line"></span>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="form-message">Message</label>
+                                <textarea id="form-message" rows="5" required placeholder="Describe your project, timeline, and goals..."></textarea>
+                                <span class="input-focus-line"></span>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary btn-glow btn-full" id="form-submit-btn">
+                                Send Transmission
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="btn-icon"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-content-wrapper">
+            <!-- Top Section: Dynamic Heading & Brand Logo -->
+            <div class="footer-top-row">
+                <h2 class="footer-heading">
+                    Lets <span class="footer-dynamic-word" id="footer-dynamic-word">design</span><br>beyond limits.
+                </h2>
+                <div class="footer-logo-wrapper">
+                    <span class="footer-logo-icon">&lt;V/&gt;</span>
+                </div>
+            </div>
+
+            <!-- Middle Section: Email, Support, Social Links -->
+            <div class="footer-middle-row">
+                <div class="footer-info-col">
+                    <span class="info-label">Email</span>
+                    <a href="mailto:vijayvarsith123@gmail.com" class="info-value email-link">vijayvarsith123@gmail.com</a>
+                </div>
+                <div class="footer-info-col">
+                    <span class="info-label">Support</span>
+                    <a href="#contact" class="info-value support-link">Contact us</a>
+                </div>
+                <div class="footer-info-col">
+                    <span class="info-label">Social</span>
+                    <div class="footer-social-icons">
+                        <a href="https://www.instagram.com/basement__trader" target="_blank" rel="noopener noreferrer" class="social-circle-btn" aria-label="Instagram">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                        </a>
+                        <a href="https://www.linkedin.com/in/vijay-varsith-i2506?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" class="social-circle-btn" aria-label="LinkedIn">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="footer-divider">
+
+            <!-- Bottom Section: Navigation links & Copyright -->
+            <div class="footer-bottom-row">
+                <div class="footer-links-group">
+                    <div class="links-column">
+                        <span class="column-title">Menu</span>
+                        <a href="#home" class="footer-nav-link">Home</a>
+                        <a href="#about" class="footer-nav-link">About</a>
+                        <a href="#projects" class="footer-nav-link">Projects</a>
+                    </div>
+                    <div class="links-column">
+                        <span class="column-title">Legal</span>
+                        <a href="#" class="footer-nav-link">Terms of service</a>
+                        <a href="#" class="footer-nav-link">Privacy Policy</a>
+                    </div>
+                </div>
+                <div class="footer-copyright-col">
+                    <p class="copyright-text">&copy; 2026 Vijay Varsith I</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Giant Background Reveal Text -->
+        <div class="giant-footer-text-container" aria-hidden="true">
+            <span class="giant-footer-text">VARSITH</span>
+        </div>
+    </footer>
+
+    <!-- Local UMD Libraries -->
+    <script src="ogl.umd.js"></script>
+    <script src="gsap.min.js"></script>
+    <script src="lenis.min.js"></script>
+    <!-- JavaScript logic file with cache-busting -->
+    <script src="script.js?v=1.4"></script>
+</body>
+</html>

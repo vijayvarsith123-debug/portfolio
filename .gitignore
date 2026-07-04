@@ -1,0 +1,13 @@
+# Ignore media assets & screenshots
+*.mp4
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webm
+
+# System & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
